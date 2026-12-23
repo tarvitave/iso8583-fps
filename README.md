@@ -85,6 +85,10 @@ superset), so a payment can arrive as ISO 8583 on FPS and leave as ISO 20022 `pa
 rail. Free interactive tools (an ISO 8583 decoder, an ISO 20022 viewer, an MT↔MX mapper) live at
 **[kibipay.com](https://kibipay.com)**.
 
+## Author
+
+Built by [Colin Wynd](https://tarvit.com/digital-assets/).
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
